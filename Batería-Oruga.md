@@ -1,6 +1,8 @@
 # 1 Unión y formación de grupos.
 Para esto se acabaron comprando unas placas de plástico negras que en las que se ponen seis pilas.
 Adjuntar esquema de distribución.
+
+
 # 2 Soldadura de punto.
 Se procedió a soldar en grupos de tres y posteriormente unir con el siguiente grupo haciendo el doblez correspondiente para obtener la disposición deseada. Podemos encontrar fotos y vídeos en la Gopro del equipo.
 
