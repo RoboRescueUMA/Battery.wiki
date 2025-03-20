@@ -8,3 +8,5 @@ Por problemas del diseño se desarmó la anterior versión para comprobar que ca
 Se seguirán los mismos pasos para construir tanto la batería de Donatello como la de Oruga. A continuación, podrás encontrar todo el proceso.
 
 # [HORU](https://github.com/RoboRescueUMA/Battery/wiki/Bater%C3%ADa-Oruga)
+
+# [MANIPULADOR](https://github.com/RoboRescueUMA/Battery/wiki/Manipulador)
