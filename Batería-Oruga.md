@@ -1,5 +1,8 @@
 ## _**Paso a paso con algo de documentación**_
 
+# Software
+Un repositorio interesante donde aparece un driver ros2 para el bms daly a través de la uart se encuentra en 
+https://github.com/RobotnikAutomation/daly_bms/tree/ros2-devel
 
 # 🔋 Construcción de batería LiFePo4
 ![IMG_20241003_191400](https://github.com/user-attachments/assets/d06b3e95-aa53-49b8-b809-0659b0052233)
