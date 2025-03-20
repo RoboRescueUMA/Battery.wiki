@@ -1,7 +1,7 @@
 # Proveedor
 https://amzn.eu/d/g3dNvUr
 # Características
-* Composición de celdas de batería	Litio
+* Composición de celdas de batería	Ion Litio (10 x 18650)
 * Número de unidades	1.0 unidad
 * Tensión	42 Voltios
 * Reutilización	Recargable
