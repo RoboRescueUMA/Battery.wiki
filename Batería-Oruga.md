@@ -1,6 +1,6 @@
 ## _**Paso a paso con algo de documentación**_
 
-# Celdas
+
 
 # Software
 Un repositorio interesante donde aparece un driver ros2 para el bms daly a través de la uart se encuentra en 
