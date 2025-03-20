@@ -26,7 +26,7 @@ Las celdas LiFePO4 (litio hierro fosfato) son reconocidas por ser más seguras e
 
 Este tipo de baterías permite una gran cantidad de ciclos de carga y descarga, gracias a la construcción interna de la pila y la estabilidad química del material activo en los electrodos. Esto significa que las celdas son menos propensas a degradarse con el tiempo.
 Proveedor :ENERDAN https://enerprof.de/en/products/enerpower-32700-lifepo4-3-2v-6000mah-ul
-Datasheet 
+Datasheet  https://github.com/RoboRescueUMA/Battery/blob/main/horu/HDCF32700-6000mAh-3.2V_3C.pdf
 ### 🧲 Tira de níquel puro
 
 Para la unión de las celdas en grupos de 3 celdas en paralelo, se ha usado níquel puro, el cual es un gran conductor. El espesor de este material es de 0.25 mm, lo que es idóneo para el método de soldadura utilizado.
