@@ -25,7 +25,9 @@ La batería será regulada mediante un BMS de la marca DALY, el cual nos dirá q
 Las celdas LiFePO4 (litio hierro fosfato) son reconocidas por ser más seguras en comparación con otras químicas de baterías de litio (como las de Li-ion o LiPo). Tienen menor riesgo de sobrecalentamiento, explosión o incendio. En total, se utilizarán 36 celdas.
 
 Este tipo de baterías permite una gran cantidad de ciclos de carga y descarga, gracias a la construcción interna de la pila y la estabilidad química del material activo en los electrodos. Esto significa que las celdas son menos propensas a degradarse con el tiempo.
+
 Proveedor :ENERDAN https://enerprof.de/en/products/enerpower-32700-lifepo4-3-2v-6000mah-ul
+
 Datasheet  https://github.com/RoboRescueUMA/Battery/blob/main/horu/HDCF32700-6000mAh-3.2V_3C.pdf
 ### 🧲 Tira de níquel puro
 
@@ -46,7 +48,7 @@ Capacidad 6000 mAh x 3 = 18000 mAh
 La configuración de 12S significa que se tienen 12 celdas conectadas en serie, elevando el voltaje total:
 
 
-Voltaje = 3.2 x 12 = 38.4V
+Voltaje = 3.2 x 12 = 38.4V nominal
 
 ## ⚙️ Construcción de la batería
 
