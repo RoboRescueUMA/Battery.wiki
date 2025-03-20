@@ -1,8 +1,11 @@
 ## _**Paso a paso con algo de documentación**_
 
+# Celdas
+
 # Software
 Un repositorio interesante donde aparece un driver ros2 para el bms daly a través de la uart se encuentra en 
 https://github.com/RobotnikAutomation/daly_bms/tree/ros2-devel
+
 
 # 🔋 Construcción de batería LiFePo4
 ![IMG_20241003_191400](https://github.com/user-attachments/assets/d06b3e95-aa53-49b8-b809-0659b0052233)
@@ -22,7 +25,8 @@ La batería será regulada mediante un BMS de la marca DALY, el cual nos dirá q
 Las celdas LiFePO4 (litio hierro fosfato) son reconocidas por ser más seguras en comparación con otras químicas de baterías de litio (como las de Li-ion o LiPo). Tienen menor riesgo de sobrecalentamiento, explosión o incendio. En total, se utilizarán 36 celdas.
 
 Este tipo de baterías permite una gran cantidad de ciclos de carga y descarga, gracias a la construcción interna de la pila y la estabilidad química del material activo en los electrodos. Esto significa que las celdas son menos propensas a degradarse con el tiempo.
-
+Proveedor :ENERDAN https://enerprof.de/en/products/enerpower-32700-lifepo4-3-2v-6000mah-ul
+Datasheet 
 ### 🧲 Tira de níquel puro
 
 Para la unión de las celdas en grupos de 3 celdas en paralelo, se ha usado níquel puro, el cual es un gran conductor. El espesor de este material es de 0.25 mm, lo que es idóneo para el método de soldadura utilizado.
