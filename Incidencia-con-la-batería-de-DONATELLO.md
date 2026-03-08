@@ -43,15 +43,15 @@ En este caso el desequilibrio supera **2 V**, lo cual se considera una condició
 
 Tras detectar el problema se procedió a **abrir el pack de baterías para inspección física**.
 
-![Celdas extraídas](images/cells_removed.png)
+![Celdas extraídas](https://cdn.discordapp.com/attachments/911947943592996894/1479443437588582503/IMG_0299.jpg?ex=69ae08d2&is=69acb752&hm=0439ef2293ba1be52f7de589227e462f3d0cf6aac6a39a2a0d890c6d24a584cf&)
 
 Se aislaron las celdas sospechosas para realizar mediciones independientes.
 
 Durante la inspección se detectaron **signos de daño físico en una de las celdas**, probablemente causado por un golpe o deformación en la parte superior del terminal.
 
-![Daño en celda](images/cell_damage_1.png)
+![Daño en celda](https://cdn.discordapp.com/attachments/911947943592996894/1479443434778398912/IMG_0306.jpg?ex=69ae08d1&is=69acb751&hm=055af9d73b0adfa46064e07b01c678e29040570c39676c2e35806ebb899d9f11&)
 
-![Daño en celda](images/cell_damage_2.png)
+![Daño en celda](https://cdn.discordapp.com/attachments/911947943592996894/1479443437152501802/IMG_0300.jpg?ex=69ae08d2&is=69acb752&hm=0de8d3326e84984f9819757664dc18cf8d76f67a83e75f426400e0b6532346c1&)
 
 Este daño pudo haber provocado:
 
@@ -99,7 +99,7 @@ Este proceso se realizaría de forma **continua y monitorizada** para evitar sob
 
 Para reconstruir el pack se intentó **volver a soldar las tiras de níquel mediante soldadura por puntos**, pero el proceso no pudo completarse porque **el soldador de puntos no estaba operativo en ese momento**.
 
-![Pack parcialmente desmontado](images/pack_partial.png)
+![Pack parcialmente desmontado](https://cdn.discordapp.com/attachments/911947943592996894/1479452375109472306/IMG_0308.jpg?ex=69ae1125&is=69acbfa5&hm=3dd69a7262a4392a0a18edab2757c4d12dc3f6f0c5ef402ad41e82bef4f6b860&)
 
 Por este motivo el proceso de reconstrucción quedó temporalmente detenido.
 
